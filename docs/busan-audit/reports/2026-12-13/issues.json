@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "target": "https://busanon.web.app/",
+  "resolved_url": "https://busanon.web.app/v38-own-city.html",
+  "visited_areas": [
+    "시청",
+    "해운대",
+    "광안리"
+  ],
+  "issues": [
+    {
+      "id": "BUSAN-20261213-001",
+      "title": "버전 표기 불일치",
+      "severity": "low",
+      "area": "전체",
+      "location": "페이지 제목과 화면 표기",
+      "virtual_state": "제목 V35, 화면 V38",
+      "difference": "현재 버전 판단 혼동",
+      "suggested_fix": "버전 값을 한 곳에서 관리",
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261213-002",
+      "title": "루트가 버전 이동 중간 페이지",
+      "severity": "medium",
+      "area": "전체",
+      "location": "https://busanon.web.app/",
+      "virtual_state": "초기 텍스트 확인 기준 기록",
+      "difference": "라이브 브라우저에서는 루트가 V38로 바로 연결됨",
+      "suggested_fix": "작업하지 않음",
+      "status": "invalidated"
+    },
+    {
+      "id": "BUSAN-20261213-003",
+      "title": "부산시청 전경의 거대한 검은 지면",
+      "severity": "high",
+      "area": "시청",
+      "location": "부산시청 광장 전경",
+      "virtual_state": "화면 아래쪽 절반이 검은 평면",
+      "difference": "광장 바닥 질감이 보이지 않음",
+      "suggested_fix": "지면 재질·그림자·조명·지형 높이·바닥면 정렬 점검",
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261213-004",
+      "title": "끝나지 않는 로딩 표시와 비어 있는 미니맵",
+      "severity": "medium",
+      "area": "시청·해운대·광안리",
+      "location": "좌하단 로딩 표시와 우상단 미니맵",
+      "virtual_state": "동네 불러오는 중 표시가 남고 시청·광안리 미니맵이 검음",
+      "difference": "로딩 완료 여부와 현재 위치 파악 어려움",
+      "suggested_fix": "로딩 완료 조건, 표시 해제, 미니맵 갱신 실패 처리 점검",
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261213-005",
+      "title": "UI 패널과 라벨 겹침·잘림",
+      "severity": "medium",
+      "area": "시청·해운대",
+      "location": "조작법 패널, 팔레드시즈 라벨",
+      "virtual_state": "패널과 버튼·라벨이 겹쳐 글자가 가려짐",
+      "difference": "안내와 장소명 읽기 어려움",
+      "suggested_fix": "z-index, 패널 위치, 라벨 충돌 회피 조정",
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261213-006",
+      "title": "해운대 시작 시점과 전경 구성",
+      "severity": "medium",
+      "area": "해운대",
+      "location": "엘시티·포디움동 앞",
+      "virtual_state": "타워 윗부분 잘림, 빈 모래 전경, 나무가 벽면에 붙어 보임",
+      "difference": "랜드마크 전체 형태 파악 어려움",
+      "suggested_fix": "시작 카메라 조정, 나무와 건물 footprint 겹침 확인",
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261213-007",
+      "title": "광안리 지면·건물·하늘 요소 표현",
+      "severity": "medium",
+      "area": "광안리",
+      "location": "모래사장, 좌측 건물, 하늘",
+      "virtual_state": "어두운 단색 모래, 검은 건물 실루엣, 설명 없는 점 무리, 약한 그림자",
+      "difference": "현실 해변 질감과 연출 의도 파악 어려움",
+      "suggested_fix": "모래 재질·조명, 원경 LOD, 드론쇼 라벨, 접지 그림자 점검",
+      "status": "confirmed"
+    }
+  ],
+  "needs_verification": [
+    "일반 사용자 환경 로딩 시간",
+    "W/Q 입력과 클릭 이동",
+    "드래그 회전과 점프",
+    "모바일 터치",
+    "콘솔·네트워크 오류",
+    "나머지 13개 이동 지역"
+  ]
+}
