@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-14",
+  "area": "해운대·광안리·센텀시티",
+  "target": "https://busanon.web.app/",
+  "resolved_url": "https://busanon.web.app/v39-own-city.html",
+  "version": "V39",
+  "visited": [
+    "해운대",
+    "광안리",
+    "벡스코",
+    "영화의전당",
+    "해운대구청"
+  ],
+  "interactions_confirmed": [
+    "휠 줌 인/아웃",
+    "Q/E 회전",
+    "라벨 클릭 자동 길안내",
+    "캐릭터 전환(부기)"
+  ],
+  "interactions_unverified": [
+    "드래그 회전",
+    "빈 지면 클릭 이동",
+    "콘솔 오류",
+    "모바일 터치"
+  ],
+  "issues": [
+    {
+      "id": "BUSAN-20261214-001",
+      "title": "센텀시티 직접 메뉴와 신세계·롯데 라벨 부재",
+      "severity": "medium",
+      "area": "센텀시티",
+      "location": "이동 메뉴, 벡스코·영화의전당 화면",
+      "coordinates": [
+        35.169,
+        129.131
+      ],
+      "virtual_state": "센텀시티 메뉴 없음, 신세계·롯데 라벨 미확인",
+      "reality_evidence": "센텀 핵심 랜드마크는 신세계 센텀시티, 롯데백화점 센텀시티점, 벡스코, 영화의전당",
+      "difference": "이름으로 찾아갈 수 없고 대형 백화점 식별 불가",
+      "suggested_fix": "센텀시티 메뉴 추가, 건물 존재 여부 확인 후 라벨·길안내 연결",
+      "evidence_links": [
+        "https://breezekorea.com/ko/busan-cinema-center-ko/"
+      ],
+      "source_dates": [
+        "확인일 2026-12-14"
+      ],
+      "status": "confirmed",
+      "error_type": "원본 데이터·콘텐츠 누락 가능성"
+    },
+    {
+      "id": "BUSAN-20261214-002",
+      "title": "벡스코 시작 카메라 벽면 붙음과 검은 주차장 면",
+      "severity": "high",
+      "area": "센텀시티",
+      "location": "벡스코",
+      "coordinates": [
+        35.167893,
+        129.135199
+      ],
+      "virtual_state": "초기 화면이 갈회색 벽으로 가득, 줌아웃 후 검은 주차장 면 과대",
+      "reality_evidence": "벡스코는 전경과 광장 맥락이 함께 보여야 식별 가능",
+      "difference": "시작 시점에서 랜드마크 인식 불가",
+      "suggested_fix": "시작 카메라 조정, 지면 재질 질감·경계 추가",
+      "evidence_links": [
+        "https://breezekorea.com/ko/busan-cinema-center-ko/"
+      ],
+      "source_dates": [
+        "라이브 관찰 2026-12-14"
+      ],
+      "status": "confirmed",
+      "error_type": "렌더링·카메라 오류"
+    },
+    {
+      "id": "BUSAN-20261214-003",
+      "title": "영화의전당 시네마운틴 뭉툭, 빅루프 약함",
+      "severity": "medium",
+      "area": "센텀시티",
+      "location": "영화의전당",
+      "coordinates": [
+        35.170003,
+        129.125851
+      ],
+      "virtual_state": "베이지 덩어리와 얇은 지붕, 바위처럼 뭉툭",
+      "reality_evidence": "상징은 세계 최장 캔틸레버 빅루프와 열린 광장",
+      "difference": "랜드마크 실루엣 식별성 부족",
+      "suggested_fix": "빅루프 판 구조 분리·강조, 경사면 재질 조정",
+      "evidence_links": [
+        "https://breezekorea.com/ko/busan-cinema-center-ko/"
+      ],
+      "source_dates": [
+        "확인일 2026-12-14"
+      ],
+      "status": "confirmed",
+      "error_type": "렌더링/모델 단순화"
+    },
+    {
+      "id": "BUSAN-20261214-004",
+      "title": "광안대교 복층 미구분, 라벨 부재",
+      "severity": "medium",
+      "area": "광안리",
+      "location": "광안대교",
+      "coordinates": [
+        35.146333,
+        129.128639
+      ],
+      "virtual_state": "주탑·케이블·행어는 있으나 상판 단일 띠, 라벨 미확인",
+      "reality_evidence": "복층 현수교, 전체 7,420m, 주경간 900m, 높이 116m",
+      "difference": "대표 랜드마크가 상징 재현 수준",
+      "suggested_fix": "상판 복층 분리, 광안대교 라벨·길안내 추가",
+      "evidence_links": [
+        "https://en.wikipedia.org/wiki/Gwangan_Bridge",
+        "https://en.wikipedia.org/wiki/Gwangalli_Beach",
+        "https://commons.wikimedia.org/wiki/File:Gwangalli_Beach_and_Gwangan_Bridge_Busan.jpg"
+      ],
+      "source_dates": [
+        "확인일 2026-12-14",
+        "Wikimedia 촬영일 2022-07-04, 저작자 Masterhatch"
+      ],
+      "status": "confirmed",
+      "error_type": "렌더링/모델 단순화"
+    },
+    {
+      "id": "BUSAN-20261214-005",
+      "title": "해운대 모래 폭 과장·직선 해안선, 동백섬 미확인",
+      "severity": "medium",
+      "area": "해운대",
+      "location": "해운대해수욕장",
+      "coordinates": [
+        35.158,
+        129.16
+      ],
+      "virtual_state": "모래 과넓고 평평, 해안선 직선, 동백섬 형태 미확인",
+      "reality_evidence": "완만한 곡선 해안과 서쪽 동백섬 구조",
+      "difference": "만 형태와 방향 감각 약화",
+      "suggested_fix": "해안선·모래 폭을 실제 데이터와 대조, 동백섬 점검",
+      "evidence_links": [
+        "https://commons.wikimedia.org/wiki/File:Haeundae_Beach_and_Haeundae_LCT_The_Sharp.jpg"
+      ],
+      "source_dates": [
+        "Wikimedia 촬영일 2021-06-12, 저작자 A Fun Couple"
+      ],
+      "status": "needs_verification",
+      "error_type": "지형 렌더링 가능성"
+    },
+    {
+      "id": "BUSAN-20261214-006",
+      "title": "엘시티 라벨 어긋남",
+      "severity": "medium",
+      "area": "해운대",
+      "location": "엘시티 일대",
+      "coordinates": null,
+      "virtual_state": "엘시티 타워 라벨이 회색 건물 위·화면 가장자리에 위치",
+      "reality_evidence": "랜드마크타워 411.6m, 101층, 부산 최고층",
+      "difference": "최고층 랜드마크를 잘못 가리킴",
+      "suggested_fix": "라벨 앵커 고정, 가장자리 클램핑 시 숨김/지시선",
+      "evidence_links": [
+        "https://en.wikipedia.org/wiki/Haeundae_LCT_The_Sharp"
+      ],
+      "source_dates": [
+        "확인일 2026-12-14"
+      ],
+      "status": "confirmed",
+      "error_type": "라벨 배치 오류"
+    },
+    {
+      "id": "BUSAN-20261214-007",
+      "title": "해운대구청 라벨 부재, 검은 도로 중앙 시작점, 과대 나무",
+      "severity": "medium",
+      "area": "해운대",
+      "location": "해운대구청",
+      "coordinates": [
+        35.1631,
+        129.1636
+      ],
+      "virtual_state": "청사·해운대역 라벨 미확인, 캐릭터가 검은 도로 중앙, 갈색 나무가 전경 가림",
+      "reality_evidence": "구청 메뉴 목적지는 청사 건물",
+      "difference": "목적지 식별 불가, 시작점 어색",
+      "suggested_fix": "청사 라벨 추가, 시작 위치 이동, 가로수 축소",
+      "evidence_links": [],
+      "source_dates": [
+        "라이브 관찰 2026-12-14"
+      ],
+      "status": "confirmed",
+      "error_type": "데이터·카메라·식재 배치"
+    }
+  ],
+  "reproduced_previous": [
+    "BUSAN-20261213-004 로딩 표시(미니맵은 개선)",
+    "BUSAN-20261213-005 UI 겹침",
+    "BUSAN-20261213-006 해운대 시작 시점",
+    "BUSAN-20261213-007 광안리 표현 부분"
+  ],
+  "resolved_previous": [
+    "BUSAN-20261213-001 버전 표기 V39 일치"
+  ],
+  "mapillary": [
+    {
+      "area": "해운대",
+      "bbox": "129.155,35.155,129.165,35.162",
+      "example_id": "1071649225030908",
+      "captured_at": "2025-06-28T11:20:28+09:00",
+      "coordinates": [
+        129.16174769767,
+        35.160369397771
+      ],
+      "compass_angle": 283.03186292371,
+      "creator": "jaydiggily",
+      "note": "최근 자료, 메타데이터만 기록"
+    },
+    {
+      "area": "광안리",
+      "bbox": "129.105,35.14,129.135,35.16",
+      "example_id": "1718346561707210",
+      "captured_at": "2010-10-25",
+      "coordinates": [
+        129.1274194237,
+        35.145026650076
+      ],
+      "compass_angle": 277.96983013335,
+      "creator": "micmin1972",
+      "note": "좁은 bbox 결과 없음, 오래된 자료라 현재로 단정 안 함"
+    },
+    {
+      "area": "센텀시티",
+      "bbox": "129.124,35.164,129.138,35.176",
+      "example_id": "1601722456702945",
+      "captured_at": "2010-10-25T21:00:17+09:00",
+      "coordinates": [
+        129.131348,
+        35.168441
+      ],
+      "compass_angle": 0,
+      "creator": "micmin1972",
+      "note": "오래된 자료라 현재 대조 근거로 안 씀"
+    }
+  ],
+  "needs_verification": [
+    "동백섬·누리마루 형태",
+    "해운대역 라벨",
+    "신세계·롯데 건물 존재 여부",
+    "드래그 회전·빈 지면 클릭 이동",
+    "콘솔 오류",
+    "센텀 상권·공사 변화 공식 확인",
+    "네이버/카카오 로드뷰·위성 직접 대조"
+  ]
+}

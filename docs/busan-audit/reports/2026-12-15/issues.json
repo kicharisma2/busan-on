@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-15",
+  "area": "서면·전포·부전",
+  "target": "https://busanon.web.app/",
+  "resolved_url": "https://busanon.web.app/v42-own-city.html",
+  "version": "V42",
+  "visited": [
+    "부산시청",
+    "벡스코",
+    "광안리",
+    "해운대 엘시티",
+    "서면 교차로",
+    "롯데백화점 부산본점 부근",
+    "서면역 부근",
+    "부전역 부근",
+    "전포카페거리 부근"
+  ],
+  "interactions_confirmed": [
+    "휠 줌",
+    "Q/E 회전",
+    "라벨 클릭 자동 길안내",
+    "캐릭터 전환(도도)"
+  ],
+  "interactions_unverified": [
+    "드래그 회전",
+    "빈 지면 클릭 이동",
+    "콘솔 오류",
+    "모바일 터치"
+  ],
+  "previous_issues_recheck": {
+    "BUSAN-20261213-004": "재현 (로딩 표시 지속, 미니맵 정상)",
+    "BUSAN-20261214-001": "미개선 재현",
+    "BUSAN-20261214-002": "부분 재현 (진입 구도 개선 추정, 자동회전 시 벽면 붙음 재현)",
+    "BUSAN-20261214-004": "재현 (라벨·복층 부재)",
+    "BUSAN-20261214-006": "부분 개선/미확인 (포디움 라벨 정렬, 타워 라벨 부재, 캐릭터 바다 위 관찰)"
+  },
+  "issues": [
+    {
+      "id": "BUSAN-20261215-001",
+      "title": "서면·전포·부전 메뉴 진입점 부재",
+      "severity": "medium",
+      "area": "서면·전포·부전",
+      "location": "이동 메뉴",
+      "coordinates": null,
+      "virtual_state": "메뉴에 서면·전포·부전·서면역·부전역·롯데백화점 항목 없음",
+      "reality_evidence": "서면은 1·2호선 환승역 중심 부산 대표 다운타운",
+      "difference": "이름으로 권역을 찾아갈 수 없음",
+      "suggested_fix": "서면·전포카페거리·부전역/시장 메뉴 추가",
+      "evidence_links": [
+        "https://breezekorea.com/ko/seomyeon-ko/",
+        "https://n-killo.github.io/ko/posts/seomyeon-guide/"
+      ],
+      "source_dates": [
+        "최종 업데이트 2026년 6월 표기, 확인일 2026-12-15",
+        "2026-11-22 확인 표기, 확인일 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-002",
+      "title": "롯데백화점 부산본점 식별 불가, 빈 회색 부지",
+      "severity": "high",
+      "area": "서면",
+      "location": "롯데백화점 부산본점 부근",
+      "coordinates": [
+        35.1569,
+        129.0553
+      ],
+      "virtual_state": "롯데 건물·라벨 식별 불가, 계단형 빈 회색 부지",
+      "reality_evidence": "롯데백화점 부산본점은 서면역 연결 핵심 랜드마크, B2~11F",
+      "difference": "최대 랜드마크가 빈 부지처럼 보임",
+      "suggested_fix": "건물 데이터 존재 확인 후 모델/라벨 추가, 지면 재질 점검",
+      "evidence_links": [
+        "https://koreacities.net/things-to-do-in-seomyeon"
+      ],
+      "source_dates": [
+        "2026년 11월 갱신 표기, 확인일 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-003",
+      "title": "서면역 출구·지하상가·역 라벨 부재",
+      "severity": "medium",
+      "area": "서면",
+      "location": "서면 교차로·서면역",
+      "coordinates": [
+        35.1578,
+        129.0592
+      ],
+      "virtual_state": "에이스메디칼타워·인제메디칼센터만 표시, 역 출구 미확인",
+      "reality_evidence": "서면역은 부산 최대 환승역, 롯데·지하상가 연결",
+      "difference": "교통 허브 기준점 부재",
+      "suggested_fix": "서면역 라벨·출구 마커·지하상가 입구 추가",
+      "evidence_links": [
+        "https://en.wikipedia.org/wiki/Seomyeon_station"
+      ],
+      "source_dates": [
+        "확인일 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-004",
+      "title": "부전역 역사·라벨 부재, 합쳐진 라벨과 빈 부지",
+      "severity": "medium",
+      "area": "부전",
+      "location": "부전역 부근",
+      "coordinates": [
+        35.1645,
+        129.0598
+      ],
+      "virtual_state": "역사·라벨 미확인, 부전1동주민센터□부산진구 청소년 문화센터 병합 라벨, 빈 회색 부지",
+      "reality_evidence": "부전역은 열차역이자 1호선 부전역·부전시장 인접, 두 역은 별도 건물",
+      "difference": "역 식별 불가, 라벨 데이터 오류",
+      "suggested_fix": "열차/지하철 부전역·부전시장 라벨 구분, □ 정제, 시작 위치 이동",
+      "evidence_links": [
+        "https://smartravel.kr/en/magazine/seomyeon-busan"
+      ],
+      "source_dates": [
+        "확인일 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-005",
+      "title": "전포카페거리 정체성 부재",
+      "severity": "medium",
+      "area": "전포",
+      "location": "전포카페거리 부근",
+      "coordinates": [
+        35.1555,
+        129.065
+      ],
+      "virtual_state": "와이비스퀘어 라벨 1개, 카페 상가·간판 식별 불가",
+      "reality_evidence": "전포성당 주변 골목에 카페·식당 약 170곳",
+      "difference": "대표 카페 골목이 일반 저층 주거지처럼 보임",
+      "suggested_fix": "구역 라벨/폴리곤과 대표 골목 시작 시점 추가",
+      "evidence_links": [
+        "https://n-killo.github.io/ko/posts/seomyeon-guide/"
+      ],
+      "source_dates": [
+        "2026-11-22 확인 표기, 확인일 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-006",
+      "title": "와이어프레임 건물, 직사각형 잔디밭, 단색 지붕",
+      "severity": "medium",
+      "area": "서면",
+      "location": "서면 교차로·서면역 일대",
+      "coordinates": [
+        35.1576,
+        129.0595
+      ],
+      "virtual_state": "골조만 있는 와이어프레임 고층, 교차로 양쪽 잔디밭, 청록·파랑 단색 지붕",
+      "reality_evidence": "상업 건물·도로 밀집 도심 (로드뷰 직접 대조 미실시)",
+      "difference": "미완성 렌더링으로 보임",
+      "suggested_fix": "재질/높이 누락, 지면 분류, 지붕 색상 기본값 점검",
+      "evidence_links": [],
+      "source_dates": [
+        "라이브 브라우저 관찰 2026-12-15"
+      ],
+      "status": "confirmed"
+    },
+    {
+      "id": "BUSAN-20261215-007",
+      "title": "과대한 붉은 줄기 나무, 도로 중앙 시작점, 검은 도로 전경",
+      "severity": "medium",
+      "area": "서면·전포·부전",
+      "location": "권역 공통",
+      "coordinates": null,
+      "virtual_state": "캐릭터 도로 중앙, 건물 2~3층 높이 붉은 줄기 나무, 검은 도로, 라벨 장면당 1~3개",
+      "reality_evidence": "서면 대로는 통행 많은 도심 간선도로",
+      "difference": "시작 구도 어색, 나무가 랜드마크 가림",
+      "suggested_fix": "가로수 스케일·색상, 시작 위치, 라벨 우선순위 점검",
+      "evidence_links": [],
+      "source_dates": [
+        "라이브 브라우저 관찰 2026-12-15"
+      ],
+      "status": "confirmed"
+    }
+  ],
+  "needs_confirmation": [
+    "롯데백화점·부전역 건물 데이터 존재 여부",
+    "NC백화점·삼정타워·쥬디스태화·부전시장 건물/라벨",
+    "엘시티 캐릭터 바다 위 현상 재현 조건",
+    "네이버/카카오 로드뷰·위성사진 직접 대조 미실시"
+  ],
+  "mapillary": {
+    "seomyeon_core_bbox": "129.053,35.152,129.068,35.163 결과 없음",
+    "jeonpo_bbox": "129.060,35.152,129.075,35.162 결과 없음",
+    "bujeon_north_example": {
+      "id": "1467088383866089",
+      "captured_at": "2023-11-11",
+      "coordinates": [
+        129.05818443916,
+        35.167019610697
+      ],
+      "compass_angle": 277.3,
+      "creator": "Chiho_Kang"
+    }
+  }
+}
