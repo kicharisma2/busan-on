@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-18",
+  "area": "동래구",
+  "target": "https://busanon.web.app/",
+  "resolved_url": "https://busanon.web.app/v55-own-city.html",
+  "version": "V55",
+  "visited": [
+    "부산시청",
+    "동래역·메가마트·대동병원 부근",
+    "충렬사",
+    "동래읍성 북문 부근",
+    "온천장·허심청·호텔농심 부근",
+    "금강공원",
+    "사직야구장",
+    "동래구청",
+    "복천박물관·동래향교 부근",
+    "롯데백화점 동래점 부근",
+    "온천천 카페거리 시도",
+    "사직119안전센터 부근",
+    "부산역",
+    "자갈치시장",
+    "광안리"
+  ],
+  "interactions_confirmed": [
+    "Q/E 회전",
+    "라벨 클릭 길안내",
+    "캐릭터 전환"
+  ],
+  "interactions_unverified": [
+    "휠 줌",
+    "드래그 회전",
+    "빈 지면 클릭 이동",
+    "콘솔 오류",
+    "모바일 터치"
+  ],
+  "drive_inbox": {
+    "new_audit_files": [
+      {
+        "name": "2026-12-17_04_dongnae.md",
+        "id": "1oTq_2qAauCbI0TLI-oqUbgp0MfKwVT-P",
+        "verdict": "건물명 희소 화면 일치, 중앙대로 폭 개선, 거점 메뉴 부분 해결, 사직119 중복·WebGL 폴백·tileFetch 타임아웃 미확인"
+      }
+    ]
+  },
+  "previous_issues_recheck": {
+    "BUSAN-20261216-002": "재현 (V55 부산역 라벨 없음)",
+    "BUSAN-20261216-001": "부분 확인 (라벨 있으나 도로 중앙·벽면, 줌 미확인)",
+    "BUSAN-20261214-004": "재현 (광안대교 라벨 없음)",
+    "BUSAN-20261213-004": "재현 (로딩 표시 잔류)",
+    "BUSAN-20261217-001": "화면 미재현, 확인 필요 유지",
+    "BUSAN-20261217-008": "줌 미확인이라 V55 재현 여부 미확인"
+  },
+  "issues": [
+    {
+      "id": "BUSAN-20261218-001",
+      "area": "동래구 안락동",
+      "title": "충렬사 라벨·사당 형태 식별 불가, 골목 벽면 구도",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": "35.200,129.095",
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-002",
+      "area": "동래구 복천동·명륜동",
+      "title": "동래읍성 북문·복천박물관·동래향교 식별 불가, 오탈자성 라벨",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": "35.204~35.209,129.088~129.089",
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-003",
+      "area": "동래구 온천동",
+      "title": "온천장·허심청·호텔농심·금강공원·온천천 식별 불가",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": "35.221,129.075~129.082",
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-004",
+      "area": "동래구",
+      "title": "동래 핵심 거점 메뉴 부재 (사직·구청·명륜역·동래는 추가됨)",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": null,
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-005",
+      "area": "동래구 명륜동·온천동",
+      "title": "메가마트 동래점·대동병원·롯데백화점 동래점 라벨 식별 불가",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": "35.205,129.078 / 35.211,129.080",
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-006",
+      "area": "동래구 사직동",
+      "title": "사직야구장 지상 라벨 부재, 사직119안전센터 중복 확인 필요",
+      "severity": "낮음",
+      "status": "확인됨/확인 필요",
+      "location": "35.192784,129.062491",
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-007",
+      "area": "동래구 복수 지점",
+      "title": "좌표 착지 스폰·카메라 클리핑 반복 (벽면·수관·탑다운·도로 중앙)",
+      "severity": "중간",
+      "status": "확인됨",
+      "location": null,
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    },
+    {
+      "id": "BUSAN-20261218-008",
+      "area": "동래구 간선도로",
+      "title": "중앙대로 폭 개선 확인, 충렬대로 등 구간 확인 필요",
+      "severity": "낮음",
+      "status": "부분 개선/확인 필요",
+      "location": null,
+      "version_checked": "V55",
+      "checked_at": "2026-12-18",
+      "detail_ref": "report.md"
+    }
+  ],
+  "mapillary": [
+    {
+      "bbox": "129.070,35.210,129.090,35.230",
+      "count": 7,
+      "latest_captured_at": "2025-05-12",
+      "latest_id": "731571992625979",
+      "coordinates": [
+        129.079105,
+        35.216084
+      ],
+      "compass_angle": 88.8,
+      "creator": "minseo12"
+    },
+    {
+      "bbox": "동래역·사직·충렬사",
+      "count": 0
+    }
+  ],
+  "next_area_candidates": [
+    "부산진구 (Drive 순환표)",
+    "광안대교·부산항대교·영도 (체크포인트)"
+  ]
+}
